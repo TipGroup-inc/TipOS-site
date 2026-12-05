@@ -15,6 +15,7 @@ Site de divulgação e apresentação do **TipOS** — sistema operacional próp
 - **Features** — kernel, GUI, FS, userland (com screenshots!)
 - **Docs** — tutoriais, tabela de syscalls, arquitetura
 - **Roadmap** — sprints e próximos passos
+- **Changelog** — mudanças, patches e atualizações
 - **Contato** — Discord da org, GitHub, insta <3
 
 ## Como rodar local
